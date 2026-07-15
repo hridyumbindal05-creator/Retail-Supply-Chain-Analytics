@@ -1,0 +1,16 @@
+warehouse_id,warehouse_name,city,region_id,capacity_sqft,manager_name,opened_date
+1,Chandigarh Distribution Hub,Chandigarh,1,40311,Xalak Nazareth,2024-02-24
+2,Mysuru Distribution Hub,Mysuru,2,18418,Vrinda Swaminathan,2024-04-29
+3,Patna Warehouse,Patna,3,64496,Om Pandey,2022-05-08
+4,Surat Warehouse,Surat,4,86556,Logan Suresh,2022-02-10
+5,Gwalior Warehouse,Gwalior,5,10772,Daniel Viswanathan,2023-12-22
+6,Jaipur Warehouse,Jaipur,1,80545,Falan Bava,2025-01-23
+7,Chennai Warehouse,Chennai,2,38760,Nitara Devan,2023-07-13
+8,Guwahati Fulfilment Centre,Guwahati,3,60968,Ekansh Dora,2023-11-20
+9,Rajkot Distribution Hub,Rajkot,4,71261,Tejas Tiwari,2022-09-19
+10,Jabalpur Fulfilment Centre,Jabalpur,5,61645,Kashvi Bhasin,2025-04-27
+11,Dehradun Fulfilment Centre,Dehradun,1,21003,Vinaya Babu,2024-05-27
+12,Kochi Distribution Hub,Kochi,2,16590,Nisha Arora,2023-06-17
+13,Patna Distribution Hub,Patna,3,69598,Anvi Wason,2023-11-01
+14,Surat Logistics Park,Surat,4,65255,Anay Thakkar,2023-06-01
+15,Gwalior Fulfilment Centre,Gwalior,5,80702,Praneel Chhabra,2022-04-17

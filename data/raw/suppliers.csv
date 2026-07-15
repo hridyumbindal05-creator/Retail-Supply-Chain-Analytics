@@ -1,0 +1,101 @@
+supplier_id,supplier_name,contact_person,email,phone,city,region_id,rating,created_at
+1,"Choudhury, Bakshi and Maharaj & Co.",Udant Dewan,chahalpahal@balan.com,+918908386379,Delhi,1,3.2,2023-04-03
+2,Ahuja-Dutta & Co.,Harini Mall,tanveernayar@chanda.com,05940781618,Dehradun,1,4.7,2022-06-28
+3,Pathak-Handa Pvt Ltd,Chakradev Kari,fariq31@mall-setty.com,+915534192832,Mumbai,4,2.7,2023-04-22
+4,Raghavan-Madan Exports,Ekta Bhalla,azadmutti@loyal-bhatti.com,5376724238,Bhopal,5,3.0,2025-08-23
+5,"Lall, Sangha and Rastogi Industries",Theodore Devi,wchand@choudhary.com,6916697848,Pune,4,4.0,2022-01-14
+6,Contractor Ltd Enterprises,Harini Choudhury,radhika27@lall.com,1489325288,Ahmedabad,4,2.9,2023-11-21
+7,Naik Group Pvt Ltd,Isaac Patil,wriddhish03@brar.com,2278248963,Jaipur,1,3.4,2023-12-06
+8,"Iyer, Muni and Rastogi & Co.",Raksha Varughese,pdara@bhatt.com,8393010310,Kolkata,3,3.6,2022-09-13
+9,Bobal-Varkey Enterprises,Arya Sunder,kevinsolanki@solanki.com,+911656670106,Amritsar,1,4.6,2025-06-20
+10,"Nori, Chopra and Kothari & Co.",Ranveer Yadav,bdey@mallick.com,+917810801326,Indore,5,2.7,2025-09-16
+11,Srivastava-Kala Traders,Daniel Gala,yagate@sha-mangal.biz,8723430980,Kolkata,3,4.7,2024-02-18
+12,"Murthy, Bhandari and Bedi Enterprises",Yadavi Wali,daksheshtrivedi@grewal.org,+913619399091,Rajkot,4,2.9,2023-12-29
+13,Virk-Mutti & Co.,Samarth Murthy,alkarandhawa@mital.com,+910799118384,Siliguri,3,4.1,2025-06-01
+14,Palla Inc & Co.,Kala Mane,rakshamittal@wadhwa.com,+914118244935,Coimbatore,2,3.1,2024-08-04
+15,Lalla PLC & Co.,Zayan Behl,sampatharadhana@aggarwal.com,4278680112,Siliguri,3,3.9,2025-11-03
+16,"Banik, Pingle and Divan Pvt Ltd",Joshua Barman,janya05@krish.com,08692322602,Chandigarh,1,4.5,2024-04-01
+17,"Natarajan, Sabharwal and Kothari Exports",Nathaniel Chokshi,ebarad@iyengar.com,03303654145,Chandigarh,1,4.7,2023-10-07
+18,"Upadhyay, Ratta and Yadav & Co.",Ayaan D’Alia,pranav94@chopra.biz,05698169340,Surat,4,3.6,2023-06-27
+19,"Sarin, Agarwal and Venkatesh Exports",Januja Sankar,narayanandipta@dash.com,6564823662,Mysuru,2,3.8,2025-04-12
+20,"Mitra, Ravi and Acharya Enterprises",Bhavini Kade,dnagy@sathe-kala.net,02148951343,Gwalior,5,3.0,2022-10-11
+21,Din Inc Pvt Ltd,Yash Soman,shahoeshi@hayer.biz,+912016328708,Mumbai,4,4.7,2022-11-10
+22,Dara Group Industries,Ucchal Wali,saanvi98@sehgal-dutt.info,04348734714,Mysuru,2,4.0,2024-02-28
+23,Magar LLC Exports,Faris Devi,vihaanrajagopal@dua.biz,05876036690,Gwalior,5,3.1,2025-02-07
+24,"Rai, Sood and Ahuja Exports",Chanchal Ramakrishnan,vyohannan@kannan.com,07065627298,Dehradun,1,4.4,2025-08-05
+25,Ramesh PLC Industries,Fiyaz Sangha,triyagopal@lad.com,+917556464170,Lucknow,1,2.9,2022-01-07
+26,"Zacharia, Ben and Palla Exports",Ekapad Baria,kotaryan@dua.com,01937452991,Indore,5,4.8,2025-07-04
+27,Mukhopadhyay Inc Traders,Devika Prashad,eissac@kibe.org,+919058651850,Jabalpur,5,2.9,2022-11-27
+28,Suri-Cherian Exports,Janaki Sharaf,radhikagoda@vig.info,06945314737,Bhopal,5,3.3,2022-02-09
+29,"Raghavan, Nayar and Balakrishnan Traders",Ekta Gopal,wkala@oak-mammen.org,4808313678,Patna,3,2.6,2025-03-07
+30,Soni Ltd Industries,Sara Badal,menontimothy@kohli-mohan.org,07885685574,Dehradun,1,4.5,2024-12-26
+31,Krishnamurthy-Kashyap Industries,Reyansh Mutti,wasonqasim@kalita.info,09894134352,Mysuru,2,4.9,2022-12-05
+32,Atwal-Walla Industries,Anusha Bath,masterjonathan@swaminathan.org,07775204711,Jabalpur,5,4.9,2025-01-09
+33,Swamy-Borah & Co.,Max Dixit,frederick31@saha.biz,07496499091,Guwahati,3,4.1,2024-06-16
+34,Kakar LLC Traders,Naksh Khatri,falandugar@rege.org,04034471349,Mumbai,4,3.1,2023-11-24
+35,"Hora, Sandal and Contractor Traders",Manthan Lata,ekbalbhasin@mohanty.org,07174648877,Jabalpur,5,4.0,2022-01-15
+36,Baral Group Pvt Ltd,Zashil Bal,karnikansh@luthra.info,7429671756,Chandigarh,1,4.8,2023-11-08
+37,Nagi-Cheema Enterprises,Forum Sabharwal,qmani@bansal-sha.com,04516808760,Indore,5,4.2,2023-03-15
+38,Vasa LLC Exports,Riya Behl,amaradeep@sarma-sundaram.com,+919324808613,Mysuru,2,3.9,2023-05-13
+39,Shenoy Inc Pvt Ltd,Wishi Manne,ojasvi77@shan.com,03982146584,Pune,4,2.7,2024-06-01
+40,Mandal Ltd Industries,Vrishti Dixit,eyohannan@natarajan-purohit.info,03396360576,Surat,4,4.7,2022-04-21
+41,Doshi-Tandon Industries,Jonathan Thakkar,harish71@shan.biz,2174596158,Delhi,1,4.3,2022-08-12
+42,Nadig-Sura Exports,Ekapad Keer,utkarsh16@chaudhry.com,4005045562,Chennai,2,3.6,2024-05-14
+43,Wali Group Traders,Onkar Gill,rajawridesh@dhar-kata.info,4740748217,Guwahati,3,4.7,2022-06-04
+44,Mistry-Samra Pvt Ltd,Tanmayi Mittal,leenasubramanian@khalsa.org,09440640909,Bhopal,5,4.1,2025-01-12
+45,"Taneja, Mangat and Karpe Traders",Theodore Gupta,laksh10@sastry-bandi.org,02145623285,Chandigarh,1,3.5,2024-09-12
+46,"Thaker, Mahajan and Gala Traders",Vasatika Merchant,ishwar71@kara.biz,5160481754,Mumbai,4,3.4,2024-03-10
+47,"Raj, Prabhu and Chokshi Industries",Urishilla Bakshi,timothy17@mittal.com,+910471138267,Ahmedabad,4,4.2,2025-02-12
+48,Zachariah-Saini Enterprises,Oeshi Chaudhary,rreddy@prabhakar.info,03515850643,Chennai,2,3.0,2022-04-30
+49,Sha Inc & Co.,Ansh Bedi,yagnesh29@biswas.com,3352904228,Bhopal,5,3.3,2022-04-13
+50,Ghosh-Choudhary Exports,Karan Aurora,wazir95@ghosh.com,+916811775891,Nagpur,4,2.9,2024-11-06
+51,Thakur-Kant Exports,Charvi Shanker,bhatvarenya@sandhu-chokshi.info,7115921249,Bengaluru,2,2.7,2023-04-27
+52,"Nair, Raj and Wali Traders",Sudiksha Tiwari,ychaudhary@contractor.info,+916576615654,Amritsar,1,3.9,2022-03-23
+53,Dua-Som & Co.,Gavin Chada,sankarangopal@pradhan.org,8516560494,Jaipur,1,4.0,2024-12-06
+54,Chawla-Tripathi & Co.,Mohammed Subramaniam,hritikpalla@pillai.org,+916899809402,Bhubaneswar,3,4.3,2023-05-04
+55,More-Nori & Co.,Abeer Golla,nandiniboase@balasubramanian.net,+916675254599,Pune,4,4.1,2024-07-25
+56,Ben and Sons Industries,Chandran Bumb,saanvi67@sathe.com,1561497840,Delhi,1,4.1,2025-02-27
+57,Rana PLC Traders,Abhimanyu Jayaraman,siddharth24@narang-dar.com,06226838851,Amritsar,1,3.8,2022-09-29
+58,Basak-Sarin Enterprises,Tripti Brahmbhatt,pushti96@sahni.biz,+915297516136,Chandigarh,1,3.2,2024-06-16
+59,"Rattan, Viswanathan and Brar & Co.",Dayita Nori,gauriganguly@uppal.com,8355231243,Ranchi,3,3.8,2025-09-29
+60,Dua Ltd Pvt Ltd,Peter Tak,rsen@naidu.info,+917744905814,Siliguri,3,4.8,2022-10-03
+61,Seth-Barad & Co.,Jyoti Mangat,chanayashica@shere-barman.info,3597820715,Delhi,1,3.9,2023-07-12
+62,"Chad, Thaman and Gera & Co.",Yug Sarma,hviswanathan@dutt.com,06590515186,Indore,5,3.4,2025-11-08
+63,Krishnan-Doctor Industries,Finn Dhaliwal,dayita62@chad.com,+918168505423,Ranchi,3,3.1,2022-04-15
+64,Sunder-Handa Pvt Ltd,Laksh Dubey,merchantharrison@zacharia.com,2962229270,Ahmedabad,4,2.5,2022-09-25
+65,Patla-Khanna & Co.,Bhavani Sen,williammore@hari-pillai.org,07468862392,Bhubaneswar,3,3.6,2025-12-16
+66,Ben-Srivastava Pvt Ltd,Harshil Varty,manefiyaz@mahajan.net,+916137506068,Bhopal,5,2.7,2025-11-16
+67,Keer-Raju Enterprises,Kavya Kapur,nagarhardik@nayak.com,07277901043,Bhopal,5,4.0,2022-10-31
+68,Wable Group Enterprises,Bhavya Khanna,jairaj03@shankar-bhatnagar.com,09808932460,Bengaluru,2,3.4,2022-03-23
+69,"Pandit, Khosla and Saha Traders",Frederick Viswanathan,ekansh88@tripathi.info,+916540515319,Mysuru,2,4.2,2023-12-26
+70,"Natarajan, Deol and Basu & Co.",Hamsini Gill,osrinivas@deshmukh.info,+914303054868,Nagpur,4,2.9,2023-04-30
+71,Kulkarni-Bansal Pvt Ltd,Bhavika Parikh,narulaanjali@pillai.biz,7652775841,Kochi,2,2.9,2023-11-12
+72,"Samra, Brar and Sani Traders",Chaaya Nagi,buchfalak@merchant.org,6275705964,Hyderabad,2,4.5,2022-08-10
+73,"Bhandari, Borde and Ravi Traders",Yochana Dutta,dharraksha@date.com,5569092755,Jaipur,1,3.0,2024-07-31
+74,Bose-Devan Traders,Mitali Murthy,zaid10@grewal.biz,1447394731,Bhubaneswar,3,2.6,2023-01-31
+75,Borah Group Pvt Ltd,Sai Chahal,idika18@mannan.com,08313237058,Patna,3,4.9,2023-07-26
+76,"Pillay, Sibal and Dayal & Co.",Dominic More,hsrinivas@rout-borah.com,01778528922,Gwalior,5,5.0,2025-01-03
+77,Thakkar-Bhakta Enterprises,Zarna Dua,nitesh25@kar.com,+914384249818,Delhi,1,2.9,2023-06-28
+78,"Ganguly, Dube and Garg Industries",Benjamin Balakrishnan,bathalka@kade.info,8447364710,Amritsar,1,3.4,2023-10-05
+79,Sarraf Group Pvt Ltd,Ucchal Jani,maanas55@pai.com,8153714732,Jabalpur,5,3.5,2025-03-26
+80,Bedi LLC & Co.,Omya Kothari,falakmunshi@dutta.net,07470168733,Kolkata,3,3.6,2024-11-30
+81,"Pandit, Bava and Bedi Industries",Warda Singhal,abhiram16@lalla.com,05060983584,Hyderabad,2,2.7,2025-09-22
+82,Raju PLC & Co.,Ati Dani,gunbirramesh@nori-pau.com,+919868000257,Raipur,5,4.6,2023-09-08
+83,"Shan, Dixit and Varma Industries",Falak Nagar,mayamistry@nayar.net,09470551694,Siliguri,3,3.3,2025-11-28
+84,"Bala, Som and Lanka Traders",Charan Srinivasan,lajitadivan@kibe.com,+917562636897,Indore,5,3.6,2024-02-16
+85,"Bhatia, Devi and Venkataraman Enterprises",Ekta Sridhar,lmurthy@walia-oommen.net,04973348434,Jabalpur,5,3.5,2022-01-01
+86,Johal-Suresh Industries,Varsha Palla,bhavna19@raghavan.com,00415747338,Bhubaneswar,3,4.5,2025-05-27
+87,Magar-Devan Industries,Wriddhish Kibe,waliupkaar@kaul.biz,07120826773,Guwahati,3,3.6,2023-03-14
+88,Nagi-Mangal Traders,Gaurav Kata,gillomisha@bansal.info,+914004991547,Rajkot,4,4.1,2023-08-05
+89,"Viswanathan, Tak and Desai Pvt Ltd",Anjali Hans,narayanannicholas@shanker.com,5493296685,Raipur,5,4.5,2023-04-27
+90,Rattan Ltd Traders,Qasim Dey,pnaik@lal.com,04549904530,Chennai,2,2.6,2023-05-17
+91,"Dani, Shroff and Mohanty Industries",Nidra Thakkar,jacob45@kant.info,+917956878339,Bhopal,5,3.5,2025-07-13
+92,Vora Group & Co.,Faras Choudhury,tiwarisamaksh@yadav.com,7139718707,Mysuru,2,3.5,2024-03-29
+93,Varghese Group & Co.,Dalbir Shere,anthony64@kamdar.com,+916518017046,Mysuru,2,2.5,2022-08-07
+94,Deshmukh Ltd & Co.,Kavya Raja,ypurohit@zacharia.com,+912868230047,Chennai,2,3.8,2022-04-13
+95,"Samra, Wali and Raghavan Industries",Yug Sharma,mohammed43@chowdhury.org,+913311907903,Bengaluru,2,2.8,2024-08-09
+96,"Basu, Ratti and Sarna Enterprises",Teerth Bhalla,yahvimann@nagar.org,5342836440,Jabalpur,5,4.9,2024-06-25
+97,"Gill, Sane and Tandon Exports",Hemangini Raj,omaja62@puri-gour.net,03342708668,Gwalior,5,3.6,2022-11-22
+98,"Desai, Rama and Kibe Traders",Samar Narayanan,senguptakamala@wason.com,+914699013983,Ahmedabad,4,4.6,2023-07-22
+99,Joshi-Natarajan Traders,Alexander Kakar,jacobsrinivas@jayaraman.com,5467854458,Rajkot,4,3.2,2022-06-08
+100,Shukla-Chaudhari Enterprises,Ekaja Jani,dhriti60@kant.com,9964235369,Hyderabad,2,3.3,2025-01-11

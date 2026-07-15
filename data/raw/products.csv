@@ -1,0 +1,501 @@
+product_id,product_name,category_id,supplier_id,brand,unit,cost_price,selling_price,is_active
+1,Realme Wireless Earbuds 357,1,75,Realme,piece,20511.08,34570.37,True
+2,Mi Smartphone 174,1,20,Mi,set,26195.22,43588.78,True
+3,JBL Power Bank 651,1,2,JBL,piece,10366.58,16541.7,True
+4,JBL Home Theatre System 713,1,16,JBL,box,24147.43,30984.08,True
+5,JBL Power Bank 144,1,97,JBL,pack,24781.92,33725.17,True
+6,JBL Power Bank 246,1,6,JBL,pack,28572.34,34180.85,True
+7,Samsung Smartphone 916,1,60,Samsung,kg,23356.54,31149.97,True
+8,JBL Smartphone 347,1,6,JBL,pack,9865.73,12252.76,True
+9,Realme LED Television 200,1,96,Realme,kg,6449.83,10086.97,True
+10,LG Bluetooth Speaker 494,1,42,LG,pack,26104.4,39853.13,True
+11,OnePlus Home Theatre System 395,1,92,OnePlus,pack,22341.77,29194.73,True
+12,Realme Bluetooth Speaker 601,1,12,Realme,box,21701.45,30973.88,True
+13,Realme Smartphone 500,1,45,Realme,box,16521.04,23519.93,True
+14,LG Home Theatre System 809,1,87,LG,kg,11795.76,14730.79,True
+15,Realme LED Television 524,1,39,Realme,piece,18299.3,25251.56,True
+16,Realme Laptop 864,1,82,Realme,piece,6795.63,10868.4,True
+17,OnePlus Smartwatch 421,1,10,OnePlus,pack,3710.97,5505.92,True
+18,OnePlus Laptop 525,1,34,OnePlus,box,26848.65,44289.38,True
+19,Sony LED Television 482,1,76,Sony,pack,11989.76,17862.45,True
+20,Sony LED Television 756,1,58,Sony,box,26232.67,31949.67,True
+21,JBL Power Bank 666,1,97,JBL,set,9578.92,13792.14,True
+22,boAt Power Bank 187,1,8,boAt,box,21376.59,25788.66,True
+23,JBL Bluetooth Speaker 742,1,50,JBL,set,1856.99,2435.12,False
+24,Sony Bluetooth Speaker 880,1,11,Sony,kg,11315.49,15737.38,True
+25,Sony Wireless Earbuds 340,1,62,Sony,box,201.61,343.95,False
+26,Samsung Power Bank 213,1,14,Samsung,set,13463.66,22030.41,True
+27,Realme LED Television 349,1,3,Realme,set,15908.89,21081.09,True
+28,OnePlus Smartwatch 331,1,20,OnePlus,pack,20168.63,36581.83,True
+29,Samsung Laptop 523,1,27,Samsung,box,5811.09,8607.06,True
+30,JBL Home Theatre System 482,1,22,JBL,set,13628.75,17712.94,True
+31,LG Wireless Earbuds 101,1,91,LG,piece,29300.0,35996.78,True
+32,Sony Laptop 580,1,17,Sony,box,5701.86,9265.29,True
+33,JBL Bluetooth Speaker 411,1,27,JBL,box,32946.28,38939.57,True
+34,boAt Bluetooth Speaker 905,1,15,boAt,set,10424.68,15468.1,True
+35,Samsung Bluetooth Speaker 348,1,88,Samsung,kg,26765.27,37590.99,True
+36,Realme Smartwatch 242,1,26,Realme,piece,21423.12,29810.04,True
+37,LG LED Television 771,1,11,LG,kg,29337.65,41865.78,True
+38,Samsung Home Theatre System 928,1,55,Samsung,kg,31337.44,42275.66,True
+39,boAt Power Bank 501,1,39,boAt,kg,24401.35,29344.28,True
+40,LG Bluetooth Speaker 765,1,42,LG,set,7548.1,11194.91,True
+41,OnePlus Wireless Earbuds 110,1,63,OnePlus,set,7405.74,8783.39,True
+42,Sony Smartphone 783,1,4,Sony,pack,18959.22,29931.34,False
+43,OnePlus Home Theatre System 323,1,86,OnePlus,piece,11820.97,15624.87,True
+44,Sony Laptop 827,1,89,Sony,kg,7445.74,11404.37,True
+45,Realme Smartwatch 562,1,44,Realme,piece,27098.01,37396.46,True
+46,Samsung Laptop 478,1,8,Samsung,kg,12504.02,18215.95,True
+47,Sony LED Television 817,1,20,Sony,box,25863.7,38636.84,True
+48,LG Wireless Earbuds 612,1,77,LG,set,12712.54,16095.97,True
+49,Sony Laptop 104,1,16,Sony,box,23358.66,40826.03,True
+50,JBL Home Theatre System 608,1,32,JBL,kg,13508.86,18702.47,True
+51,Realme LED Television 977,1,45,Realme,pack,10746.01,15939.39,True
+52,Sony Bluetooth Speaker 820,1,14,Sony,set,33032.87,42608.65,True
+53,Mi Smartwatch 825,1,4,Mi,pack,31357.33,41814.07,True
+54,Mi Wireless Earbuds 694,1,96,Mi,box,21287.2,35074.52,True
+55,JBL Smartwatch 591,1,51,JBL,piece,31759.35,37539.46,True
+56,Realme Laptop 451,1,95,Realme,piece,15647.12,28196.23,True
+57,OnePlus LED Television 708,1,57,OnePlus,set,10519.34,15698.54,True
+58,Sony Laptop 313,1,95,Sony,box,18976.5,25459.79,True
+59,Realme Laptop 926,1,100,Realme,box,488.35,834.64,True
+60,Sony LED Television 752,1,14,Sony,set,14007.37,20766.41,True
+61,boAt Smartwatch 519,1,69,boAt,piece,1198.77,1690.04,True
+62,Sony Home Theatre System 100,1,29,Sony,pack,16846.55,30152.02,True
+63,LG LED Television 261,1,80,LG,kg,545.07,661.58,False
+64,Patanjali Sugar 1kg 538,2,3,Patanjali,pack,30070.4,44035.8,True
+65,Fortune Salt 1kg 402,2,49,Fortune,box,24449.95,34879.36,True
+66,Patanjali Sugar 1kg 100,2,81,Patanjali,piece,12056.99,20781.03,True
+67,Patanjali Masala Mix 775,2,37,Patanjali,pack,26902.8,38591.62,True
+68,Patanjali Sugar 1kg 589,2,58,Patanjali,pack,1051.24,1673.43,False
+69,Tata Atta 10kg 501,2,76,Tata,box,8325.49,11418.9,True
+70,Patanjali Green Tea Pack 662,2,31,Patanjali,piece,20588.28,29473.04,True
+71,India Gate Masala Mix 614,2,21,India Gate,box,11382.71,19379.66,True
+72,Tata Atta 10kg 239,2,55,Tata,kg,34412.96,43547.41,True
+73,Aashirvaad Sunflower Oil 1L 378,2,7,Aashirvaad,piece,34697.68,44302.08,True
+74,India Gate Masala Mix 152,2,100,India Gate,box,11160.99,13867.6,True
+75,Tata Sugar 1kg 951,2,99,Tata,piece,11242.78,14299.45,True
+76,Tata Basmati Rice 5kg 172,2,5,Tata,kg,30996.82,41248.97,True
+77,India Gate Atta 10kg 618,2,57,India Gate,pack,26488.94,42227.58,True
+78,Saffola Green Tea Pack 608,2,97,Saffola,set,10319.32,12845.12,True
+79,India Gate Atta 10kg 751,2,36,India Gate,piece,31252.8,43628.34,True
+80,Tata Atta 10kg 688,2,49,Tata,kg,19989.41,23971.15,True
+81,India Gate Toor Dal 1kg 324,2,2,India Gate,box,4018.35,6583.8,True
+82,Fortune Green Tea Pack 776,2,91,Fortune,pack,15297.34,24439.15,True
+83,Saffola Masala Mix 169,2,75,Saffola,piece,4027.42,4794.87,True
+84,Aashirvaad Atta 10kg 715,2,74,Aashirvaad,box,10543.71,13615.39,True
+85,Saffola Sunflower Oil 1L 691,2,41,Saffola,set,10233.41,12828.52,False
+86,India Gate Salt 1kg 739,2,94,India Gate,pack,24179.3,33264.13,True
+87,Fortune Sunflower Oil 1L 671,2,54,Fortune,kg,16744.44,24469.53,True
+88,Patanjali Sugar 1kg 137,2,22,Patanjali,set,29790.87,44719.44,True
+89,Tata Masala Mix 306,2,3,Tata,pack,28125.96,35182.32,True
+90,India Gate Salt 1kg 323,2,86,India Gate,pack,15321.24,24088.83,True
+91,India Gate Basmati Rice 5kg 202,2,21,India Gate,set,15493.41,23047.43,True
+92,Saffola Atta 10kg 738,2,91,Saffola,piece,31259.22,39286.0,True
+93,Patanjali Sunflower Oil 1L 870,2,1,Patanjali,kg,12144.89,17277.28,True
+94,Aashirvaad Toor Dal 1kg 416,2,16,Aashirvaad,pack,18047.88,25231.93,True
+95,Tata Atta 10kg 179,2,8,Tata,box,25722.68,36599.95,True
+96,Patanjali Salt 1kg 515,2,76,Patanjali,pack,26470.07,37923.39,True
+97,Tata Sunflower Oil 1L 995,2,68,Tata,kg,8563.95,10360.95,False
+98,Patanjali Masala Mix 376,2,97,Patanjali,pack,1158.35,1652.32,False
+99,Saffola Atta 10kg 956,2,49,Saffola,kg,493.19,730.33,True
+100,India Gate Salt 1kg 593,2,22,India Gate,box,4153.46,5117.78,True
+101,Saffola Salt 1kg 279,2,60,Saffola,piece,11159.73,17103.53,False
+102,Patanjali Atta 10kg 388,2,34,Patanjali,box,17525.43,25992.01,True
+103,Saffola Toor Dal 1kg 862,2,46,Saffola,pack,8671.5,14016.5,True
+104,Patanjali Masala Mix 836,2,87,Patanjali,set,10791.48,13625.11,True
+105,Aashirvaad Sunflower Oil 1L 242,2,78,Aashirvaad,set,24225.06,32455.49,True
+106,Saffola Basmati Rice 5kg 215,2,14,Saffola,piece,24249.35,36764.28,True
+107,Aashirvaad Toor Dal 1kg 853,2,30,Aashirvaad,set,15999.2,19560.21,True
+108,Tata Masala Mix 427,2,54,Tata,kg,13216.34,20778.62,True
+109,Saffola Basmati Rice 5kg 477,2,69,Saffola,piece,1923.75,2853.76,True
+110,India Gate Atta 10kg 852,2,75,India Gate,pack,5444.73,9546.91,True
+111,Patanjali Green Tea Pack 431,2,63,Patanjali,box,19098.24,31659.27,True
+112,Tata Sugar 1kg 354,2,96,Tata,box,26543.6,41490.03,True
+113,Fortune Sugar 1kg 804,2,70,Fortune,set,6707.72,10960.86,True
+114,Fortune Sunflower Oil 1L 407,2,18,Fortune,box,22939.31,28121.51,True
+115,Patanjali Masala Mix 154,2,44,Patanjali,kg,9904.06,15354.23,True
+116,Patanjali Sunflower Oil 1L 296,2,82,Patanjali,pack,13344.61,24163.34,True
+117,Aashirvaad Sunflower Oil 1L 793,2,60,Aashirvaad,piece,27380.54,33293.5,True
+118,Tata Sugar 1kg 781,2,99,Tata,pack,17819.38,23711.26,True
+119,India Gate Sugar 1kg 573,2,54,India Gate,pack,26976.17,43142.46,True
+120,Saffola Atta 10kg 580,2,45,Saffola,box,946.21,1252.66,True
+121,India Gate Salt 1kg 875,2,24,India Gate,kg,16269.36,20058.93,True
+122,India Gate Toor Dal 1kg 988,2,79,India Gate,pack,5068.13,8636.07,True
+123,Saffola Sunflower Oil 1L 685,2,92,Saffola,pack,24711.44,42821.3,True
+124,Fortune Atta 10kg 622,2,98,Fortune,kg,18683.54,33952.0,True
+125,Aashirvaad Sunflower Oil 1L 346,2,94,Aashirvaad,piece,19307.39,30881.36,True
+126,Aashirvaad Masala Mix 449,2,70,Aashirvaad,set,9483.49,16657.36,True
+127,Peter England Kids T-Shirt 651,3,31,Peter England,piece,32984.19,40404.71,True
+128,Fabindia Formal Trousers 152,3,29,Fabindia,piece,26225.23,40090.73,True
+129,Allen Solly Denim Jeans 617,3,42,Allen Solly,box,4782.93,6907.22,True
+130,Peter England Men's Cotton Shirt 557,3,49,Peter England,box,20300.73,26143.8,True
+131,Fabindia Casual Hoodie 536,3,92,Fabindia,kg,26151.97,37300.08,True
+132,Fabindia Kids T-Shirt 299,3,47,Fabindia,piece,5230.11,6777.0,True
+133,Allen Solly Winter Jacket 970,3,41,Allen Solly,kg,20031.5,24364.28,True
+134,W Formal Trousers 315,3,88,W,set,9002.6,13517.82,True
+135,Allen Solly Kids T-Shirt 120,3,70,Allen Solly,kg,20947.28,26011.4,True
+136,Biba Kids T-Shirt 712,3,51,Biba,kg,26447.49,35645.38,True
+137,Levi's Denim Jeans 314,3,3,Levi's,set,2228.98,3649.83,True
+138,Levi's Formal Trousers 142,3,51,Levi's,pack,2852.32,4775.28,True
+139,Allen Solly Men's Cotton Shirt 312,3,78,Allen Solly,piece,21214.68,31589.79,True
+140,W Formal Trousers 611,3,12,W,kg,7330.36,12765.75,True
+141,Peter England Denim Jeans 973,3,88,Peter England,piece,18128.2,29392.11,True
+142,Fabindia Denim Jeans 162,3,50,Fabindia,kg,24328.98,32142.83,True
+143,Levi's Denim Jeans 541,3,19,Levi's,set,6339.68,8174.73,True
+144,Peter England Formal Trousers 957,3,97,Peter England,piece,8243.62,14419.2,True
+145,Levi's Ethnic Saree 730,3,49,Levi's,pack,33156.03,41133.4,False
+146,Biba Kids T-Shirt 460,3,82,Biba,piece,2849.66,3556.47,True
+147,Biba Formal Trousers 537,3,100,Biba,kg,2479.01,3728.98,True
+148,W Men's Cotton Shirt 775,3,50,W,piece,21529.93,35598.62,True
+149,Levi's Formal Trousers 705,3,34,Levi's,set,545.6,938.8,True
+150,Allen Solly Ethnic Saree 623,3,93,Allen Solly,kg,27533.35,37344.61,True
+151,Peter England Kids T-Shirt 384,3,50,Peter England,kg,1897.57,3405.72,True
+152,Peter England Formal Trousers 581,3,19,Peter England,piece,24239.0,39332.77,True
+153,Peter England Winter Jacket 157,3,36,Peter England,pack,32429.47,39387.1,True
+154,Biba Denim Jeans 685,3,33,Biba,piece,5603.94,8897.64,True
+155,Fabindia Casual Hoodie 919,3,88,Fabindia,kg,2635.64,3185.06,True
+156,Biba Kids T-Shirt 628,3,85,Biba,piece,10189.07,16962.58,True
+157,W Ethnic Saree 867,3,57,W,piece,1026.61,1514.85,True
+158,Biba Formal Trousers 447,3,26,Biba,piece,6564.43,10644.23,True
+159,Fabindia Casual Hoodie 360,3,46,Fabindia,box,15998.2,20560.41,True
+160,Allen Solly Women's Kurti 676,3,89,Allen Solly,pack,33507.66,41372.09,True
+161,Biba Formal Trousers 282,3,24,Biba,set,5712.1,7174.14,False
+162,Peter England Women's Kurti 905,3,76,Peter England,box,16624.94,29462.86,True
+163,Fabindia Kids T-Shirt 965,3,1,Fabindia,piece,13291.99,19905.86,True
+164,Levi's Kids T-Shirt 721,3,6,Levi's,box,12641.17,19440.49,True
+165,Levi's Men's Cotton Shirt 854,3,36,Levi's,set,7923.45,10374.59,True
+166,Allen Solly Women's Kurti 715,3,89,Allen Solly,pack,7585.68,13396.28,True
+167,Fabindia Ethnic Saree 859,3,77,Fabindia,kg,23689.68,34041.63,True
+168,Allen Solly Kids T-Shirt 674,3,38,Allen Solly,piece,8784.28,10481.37,True
+169,Levi's Denim Jeans 757,3,77,Levi's,set,11146.35,17775.36,True
+170,Allen Solly Formal Trousers 963,3,95,Allen Solly,set,25611.08,32950.7,True
+171,Allen Solly Men's Cotton Shirt 330,3,82,Allen Solly,box,31342.21,44342.49,False
+172,Peter England Women's Kurti 669,3,17,Peter England,set,11604.13,18604.19,True
+173,Biba Men's Cotton Shirt 426,3,8,Biba,box,23766.41,36574.4,True
+174,W Casual Hoodie 208,3,41,W,piece,8461.84,15155.91,True
+175,Allen Solly Kids T-Shirt 577,3,79,Allen Solly,piece,12818.8,22046.96,True
+176,Peter England Casual Hoodie 395,3,30,Peter England,set,8432.12,11683.43,True
+177,W Women's Kurti 173,3,33,W,piece,14813.4,21304.2,True
+178,Allen Solly Men's Cotton Shirt 827,3,87,Allen Solly,set,7779.92,11640.57,True
+179,Biba Formal Trousers 505,3,97,Biba,pack,12392.75,14930.49,True
+180,Peter England Casual Hoodie 899,3,49,Peter England,piece,8376.41,12624.42,True
+181,Allen Solly Casual Hoodie 324,3,99,Allen Solly,box,13693.85,17810.05,True
+182,Peter England Casual Hoodie 206,3,70,Peter England,piece,4869.58,6786.89,True
+183,Levi's Denim Jeans 629,3,20,Levi's,box,18768.9,26800.41,True
+184,Biba Kids T-Shirt 794,3,1,Biba,box,31340.98,42493.65,True
+185,Biba Denim Jeans 352,3,3,Biba,pack,20391.04,34851.11,True
+186,Biba Winter Jacket 892,3,57,Biba,box,22188.59,31928.54,True
+187,W Kids T-Shirt 540,3,72,W,piece,12056.72,18930.3,True
+188,W Denim Jeans 858,3,61,W,set,2785.26,4574.32,True
+189,Levi's Women's Kurti 422,3,71,Levi's,piece,5484.81,6853.71,True
+190,Milton Bedsheet Set 349,4,21,Milton,set,17961.45,22013.69,True
+191,Wonderchef Bedsheet Set 325,4,98,Wonderchef,box,554.33,662.37,True
+192,Wonderchef Bedsheet Set 475,4,51,Wonderchef,piece,4734.35,6233.87,True
+193,Hawkins Table Lamp 285,4,60,Hawkins,pack,19422.61,27063.95,True
+194,Bombay Dyeing Storage Containers 985,4,80,Bombay Dyeing,set,865.28,1504.25,True
+195,Bombay Dyeing Cushion Covers 411,4,94,Bombay Dyeing,kg,13344.08,20570.08,True
+196,Bombay Dyeing Bedsheet Set 990,4,5,Bombay Dyeing,box,23795.25,29491.02,True
+197,Wonderchef Non-Stick Cookware Set 527,4,40,Wonderchef,box,11822.4,20728.12,True
+198,Milton Curtain Set 688,4,79,Milton,kg,14831.82,21645.47,True
+199,Prestige Pressure Cooker 779,4,3,Prestige,box,6915.44,9145.59,True
+200,Hawkins Cushion Covers 511,4,75,Hawkins,piece,19660.92,24433.35,True
+201,Wonderchef Non-Stick Cookware Set 986,4,15,Wonderchef,kg,21436.81,33599.95,True
+202,Cello Table Lamp 739,4,5,Cello,kg,23545.26,28814.86,True
+203,Prestige Dinner Set 801,4,59,Prestige,kg,17887.85,22703.27,True
+204,Bombay Dyeing Pressure Cooker 836,4,76,Bombay Dyeing,piece,15862.57,19181.8,True
+205,Milton Curtain Set 618,4,32,Milton,box,12945.47,20897.33,True
+206,Prestige Pressure Cooker 132,4,57,Prestige,set,9673.47,11976.51,True
+207,Cello Curtain Set 213,4,62,Cello,pack,28183.63,42348.88,True
+208,Wonderchef Pressure Cooker 247,4,16,Wonderchef,pack,27495.37,37869.59,True
+209,Wonderchef Cushion Covers 738,4,47,Wonderchef,pack,20534.98,28914.02,True
+210,Wonderchef Storage Containers 789,4,52,Wonderchef,piece,19374.12,26275.12,True
+211,Prestige Storage Containers 836,4,72,Prestige,box,23614.55,31351.63,True
+212,Hawkins Table Lamp 576,4,36,Hawkins,pack,18271.92,32139.81,True
+213,Cello Cushion Covers 308,4,73,Cello,kg,3690.43,5710.44,True
+214,Prestige Cushion Covers 604,4,80,Prestige,box,25179.36,36997.88,True
+215,Wonderchef Storage Containers 827,4,96,Wonderchef,box,24013.81,41500.18,True
+216,Prestige Non-Stick Cookware Set 160,4,57,Prestige,box,21233.94,33623.62,True
+217,Prestige Curtain Set 252,4,16,Prestige,piece,8766.76,10844.11,True
+218,Milton Curtain Set 894,4,78,Milton,kg,1529.79,1959.71,True
+219,Wonderchef Dinner Set 520,4,94,Wonderchef,set,14154.43,23653.85,True
+220,Bombay Dyeing Table Lamp 911,4,27,Bombay Dyeing,box,9502.87,13851.86,True
+221,Wonderchef Storage Containers 828,4,77,Wonderchef,pack,17467.94,21921.24,False
+222,Prestige Table Lamp 916,4,62,Prestige,pack,31709.52,38393.43,True
+223,Cello Curtain Set 746,4,36,Cello,kg,23989.97,37106.84,True
+224,Wonderchef Table Lamp 955,4,86,Wonderchef,pack,14969.02,20845.67,True
+225,Prestige Cushion Covers 161,4,76,Prestige,pack,24449.69,37801.92,True
+226,Bombay Dyeing Table Lamp 831,4,89,Bombay Dyeing,kg,20995.12,26615.57,True
+227,Prestige Cushion Covers 671,4,1,Prestige,piece,11216.25,14672.99,True
+228,Milton Cushion Covers 329,4,21,Milton,box,19801.63,31573.71,True
+229,Prestige Curtain Set 147,4,13,Prestige,kg,8125.59,13314.24,True
+230,Cello Curtain Set 576,4,1,Cello,kg,11065.65,15942.7,True
+231,Hawkins Pressure Cooker 558,4,89,Hawkins,kg,19787.33,25968.05,True
+232,Cello Pressure Cooker 540,4,2,Cello,kg,8123.49,9702.64,False
+233,Hawkins Storage Containers 813,4,78,Hawkins,piece,14931.92,20714.59,True
+234,Hawkins Storage Containers 624,4,93,Hawkins,kg,14340.96,24716.95,True
+235,Cello Cushion Covers 238,4,57,Cello,piece,25211.11,41991.58,True
+236,Bombay Dyeing Dinner Set 456,4,51,Bombay Dyeing,pack,11813.18,14143.68,True
+237,Milton Pressure Cooker 622,4,62,Milton,pack,9473.49,14007.78,True
+238,Cello Table Lamp 155,4,60,Cello,set,24747.1,37203.33,True
+239,Bombay Dyeing Dinner Set 145,4,3,Bombay Dyeing,kg,20926.35,30740.09,True
+240,Milton Pressure Cooker 827,4,85,Milton,pack,23478.51,35829.93,True
+241,Prestige Curtain Set 343,4,61,Prestige,pack,8892.1,11692.88,True
+242,Hawkins Pressure Cooker 258,4,92,Hawkins,kg,26843.1,35714.39,True
+243,Cello Curtain Set 545,4,84,Cello,piece,11874.75,18356.63,True
+244,Hawkins Table Lamp 853,4,81,Hawkins,piece,18129.51,28626.38,True
+245,Wonderchef Curtain Set 384,4,22,Wonderchef,set,6216.21,10073.27,True
+246,Prestige Curtain Set 577,4,71,Prestige,piece,13742.88,24824.21,True
+247,Wonderchef Bedsheet Set 132,4,24,Wonderchef,piece,29438.31,42917.67,True
+248,Cello Bedsheet Set 894,4,97,Cello,set,29316.29,36319.52,True
+249,Milton Curtain Set 465,4,53,Milton,piece,9959.27,15051.34,True
+250,Prestige Table Lamp 130,4,45,Prestige,box,16876.85,19904.97,True
+251,Prestige Cushion Covers 472,4,48,Prestige,piece,25898.65,43386.28,True
+252,Wonderchef Curtain Set 604,4,12,Wonderchef,pack,25230.55,40043.34,True
+253,Dabur Hair Oil 789,5,90,Dabur,set,21202.09,26462.55,True
+254,Dove Toothpaste 277,5,51,Dove,set,27096.71,41985.07,True
+255,Lakme Body Lotion 352,5,50,Lakme,pack,7925.69,14216.82,True
+256,Dove Sunscreen SPF50 454,5,98,Dove,set,1712.2,2971.45,True
+257,Dove Talcum Powder 471,5,61,Dove,set,2567.36,3538.7,True
+258,Patanjali Deodorant 442,5,23,Patanjali,kg,7942.81,9921.9,True
+259,Dabur Hair Oil 883,5,43,Dabur,set,30968.59,39093.34,True
+260,Dove Face Wash 167,5,89,Dove,pack,19645.18,28154.89,True
+261,Nivea Shampoo 400ml 375,5,36,Nivea,kg,10870.04,18846.93,True
+262,Dabur Shampoo 400ml 252,5,56,Dabur,box,33428.69,42242.1,True
+263,Nivea Hair Oil 931,5,34,Nivea,kg,5210.29,6480.01,True
+264,Dove Face Wash 792,5,1,Dove,piece,19435.58,23026.1,True
+265,Patanjali Deodorant 807,5,57,Patanjali,piece,3624.36,5000.1,True
+266,Himalaya Deodorant 892,5,85,Himalaya,box,27626.23,37827.19,True
+267,Lakme Hair Oil 886,5,86,Lakme,piece,22820.59,35623.09,True
+268,Lakme Body Lotion 627,5,77,Lakme,pack,3944.73,5081.96,True
+269,Dove Face Wash 114,5,66,Dove,set,13066.96,23525.62,True
+270,Dabur Face Wash 973,5,6,Dabur,set,24979.15,29499.14,True
+271,Dabur Shampoo 400ml 116,5,4,Dabur,box,5578.29,8787.67,True
+272,Patanjali Face Wash 958,5,7,Patanjali,box,25322.99,33387.22,True
+273,Dove Toothpaste 326,5,93,Dove,kg,11475.76,15456.15,True
+274,Dove Face Wash 288,5,9,Dove,piece,33896.46,43270.16,True
+275,Dove Toothpaste 524,5,18,Dove,piece,17319.12,25642.54,True
+276,Dabur Body Lotion 540,5,100,Dabur,box,34614.62,43331.21,True
+277,Patanjali Body Lotion 217,5,94,Patanjali,box,5164.03,6834.1,True
+278,Lakme Hair Oil 895,5,35,Lakme,set,4993.48,7267.36,True
+279,Patanjali Deodorant 806,5,23,Patanjali,kg,23814.51,32638.47,True
+280,Patanjali Face Wash 252,5,93,Patanjali,box,106.08,171.87,True
+281,Dabur Toothpaste 527,5,92,Dabur,piece,28604.78,43592.53,True
+282,Lakme Toothpaste 462,5,66,Lakme,piece,17917.44,22169.94,True
+283,Himalaya Hair Oil 392,5,8,Himalaya,box,32506.85,44101.81,True
+284,Patanjali Hair Oil 683,5,84,Patanjali,piece,20360.62,30442.24,True
+285,Dabur Toothpaste 460,5,93,Dabur,set,1278.11,1919.99,True
+286,Nivea Sunscreen SPF50 913,5,29,Nivea,piece,31197.3,39962.78,True
+287,Nivea Talcum Powder 377,5,71,Nivea,kg,33930.53,40216.55,True
+288,Dabur Toothpaste 196,5,28,Dabur,set,27815.19,41270.9,True
+289,Dabur Sunscreen SPF50 601,5,16,Dabur,set,8145.47,11420.6,False
+290,Dove Face Wash 430,5,32,Dove,box,23490.5,38507.54,False
+291,Patanjali Face Wash 324,5,36,Patanjali,pack,12358.29,16699.34,True
+292,Patanjali Talcum Powder 643,5,66,Patanjali,piece,11402.52,15976.23,True
+293,Himalaya Body Lotion 543,5,79,Himalaya,pack,18263.74,27594.28,True
+294,Dabur Body Lotion 780,5,19,Dabur,kg,27789.61,41204.22,True
+295,Dove Toothpaste 267,5,31,Dove,piece,4300.46,6377.71,True
+296,Lakme Body Lotion 448,5,69,Lakme,pack,6574.04,10496.71,True
+297,Dabur Sunscreen SPF50 750,5,96,Dabur,piece,35668.24,44556.99,True
+298,Nivea Body Lotion 626,5,64,Nivea,piece,764.61,945.99,True
+299,Lakme Face Wash 233,5,3,Lakme,pack,16765.7,25446.67,True
+300,Dove Toothpaste 876,5,29,Dove,box,16245.57,25776.92,True
+301,Dabur Hair Oil 197,5,37,Dabur,pack,35859.26,44730.04,False
+302,Himalaya Shampoo 400ml 860,5,95,Himalaya,piece,8249.78,9880.76,True
+303,Dove Toothpaste 866,5,74,Dove,piece,13327.72,19298.81,True
+304,Lakme Toothpaste 755,5,61,Lakme,kg,16986.26,21962.9,True
+305,Himalaya Body Lotion 829,5,8,Himalaya,box,23936.83,41713.29,True
+306,Patanjali Face Wash 335,5,60,Patanjali,set,14348.59,22991.96,True
+307,Lakme Body Lotion 118,5,58,Lakme,kg,26505.67,35687.14,True
+308,Patanjali Talcum Powder 871,5,96,Patanjali,box,9653.75,15658.79,True
+309,Nivea Body Lotion 432,5,79,Nivea,pack,5959.66,9646.69,True
+310,Dabur Body Lotion 231,5,62,Dabur,kg,12701.62,16299.74,True
+311,Lakme Body Lotion 567,5,44,Lakme,piece,7838.47,11463.6,True
+312,Himalaya Body Lotion 774,5,45,Himalaya,pack,25640.69,36232.96,True
+313,Himalaya Shampoo 400ml 388,5,5,Himalaya,pack,16144.39,23755.97,True
+314,Nivea Toothpaste 643,5,92,Nivea,set,8363.33,10478.64,True
+315,Nike Kids School Shoes 952,6,3,Nike,box,14590.29,22821.59,True
+316,Puma Kids School Shoes 804,6,99,Puma,set,23008.11,28219.57,True
+317,Puma Sandals 779,6,58,Puma,kg,16536.47,22708.14,True
+318,Adidas Running Shoes 690,6,32,Adidas,set,24238.65,31615.08,True
+319,Nike Casual Sneakers 448,6,7,Nike,pack,8160.18,10974.41,False
+320,Puma Sports Shoes 517,6,86,Puma,kg,2563.33,3792.44,True
+321,Adidas Flip Flops 864,6,68,Adidas,piece,33027.21,44424.05,True
+322,Woodland Loafers 834,6,29,Woodland,set,15468.03,18729.78,True
+323,Nike Sports Shoes 835,6,75,Nike,pack,9770.28,13182.35,True
+324,Bata Formal Leather Shoes 829,6,23,Bata,pack,19577.99,25278.34,True
+325,Liberty Sports Shoes 152,6,28,Liberty,kg,2580.83,4069.2,True
+326,Nike Kids School Shoes 532,6,65,Nike,set,4757.56,6323.13,True
+327,Puma Loafers 399,6,80,Puma,kg,24796.1,34495.69,True
+328,Nike Kids School Shoes 187,6,81,Nike,pack,22849.07,31903.8,True
+329,Bata Casual Sneakers 145,6,3,Bata,piece,18455.05,24823.81,True
+330,Liberty Formal Leather Shoes 361,6,86,Liberty,kg,6463.42,8129.07,True
+331,Adidas Running Shoes 286,6,42,Adidas,set,9368.54,14490.2,True
+332,Bata Sports Shoes 359,6,98,Bata,piece,30455.16,39036.78,True
+333,Adidas Loafers 200,6,2,Adidas,set,22395.16,28516.12,True
+334,Bata Running Shoes 830,6,66,Bata,kg,10019.89,12042.83,True
+335,Puma Casual Sneakers 260,6,87,Puma,box,20648.37,29704.27,True
+336,Adidas Loafers 457,6,39,Adidas,set,18665.42,31714.1,True
+337,Bata Sandals 453,6,60,Bata,pack,3116.32,5306.27,True
+338,Bata Sports Shoes 284,6,33,Bata,pack,23809.27,29416.19,True
+339,Puma Sandals 337,6,87,Puma,kg,29290.93,42512.93,True
+340,Adidas Kids School Shoes 554,6,17,Adidas,kg,7953.88,9688.51,True
+341,Nike Sports Shoes 974,6,86,Nike,piece,12288.96,21772.48,True
+342,Puma Running Shoes 825,6,12,Puma,box,19873.27,29170.45,True
+343,Adidas Running Shoes 588,6,81,Adidas,pack,2876.92,3514.3,True
+344,Adidas Running Shoes 187,6,77,Adidas,piece,35866.12,42325.63,True
+345,Puma Kids School Shoes 503,6,53,Puma,set,13553.62,17777.69,True
+346,Liberty Kids School Shoes 379,6,96,Liberty,piece,16892.33,21434.34,True
+347,Bata Kids School Shoes 868,6,30,Bata,box,26826.78,42117.61,True
+348,Adidas Loafers 612,6,95,Adidas,piece,18449.84,29591.05,True
+349,Woodland Sandals 456,6,74,Woodland,box,22718.55,34109.0,True
+350,Puma Casual Sneakers 433,6,49,Puma,kg,18447.55,24011.05,True
+351,Puma Sandals 846,6,98,Puma,piece,522.87,621.82,True
+352,Liberty Running Shoes 611,6,84,Liberty,set,6080.73,8037.21,True
+353,Adidas Flip Flops 961,6,54,Adidas,piece,14566.9,17462.41,True
+354,Liberty Casual Sneakers 487,6,82,Liberty,set,3007.71,4104.31,True
+355,Liberty Sandals 514,6,99,Liberty,set,18757.69,30207.54,True
+356,Woodland Loafers 981,6,51,Woodland,box,29547.99,43298.89,True
+357,Woodland Flip Flops 694,6,41,Woodland,piece,21929.45,39056.86,True
+358,Adidas Sports Shoes 510,6,84,Adidas,kg,5502.02,9914.39,True
+359,Adidas Sandals 248,6,7,Adidas,box,18756.58,32038.64,True
+360,Adidas Formal Leather Shoes 365,6,95,Adidas,piece,1886.78,2683.42,True
+361,Nike Flip Flops 210,6,47,Nike,pack,3247.17,4204.71,True
+362,Liberty Kids School Shoes 746,6,78,Liberty,kg,33056.34,44713.06,True
+363,Woodland Sports Shoes 594,6,98,Woodland,set,33864.36,41497.82,True
+364,Nike Sports Shoes 867,6,61,Nike,piece,16750.75,24554.02,True
+365,Puma Sports Shoes 405,6,99,Puma,piece,16924.15,23329.78,True
+366,Bata Kids School Shoes 286,6,50,Bata,set,25810.86,31248.77,True
+367,Puma Formal Leather Shoes 399,6,62,Puma,piece,19185.52,31715.57,True
+368,Liberty Running Shoes 230,6,90,Liberty,piece,15923.19,25888.54,True
+369,Woodland Sandals 500,6,34,Woodland,kg,13991.34,22992.76,True
+370,Woodland Running Shoes 165,6,69,Woodland,box,8822.7,11349.66,True
+371,Puma Formal Leather Shoes 611,6,95,Puma,set,16499.98,21769.03,False
+372,Nike Formal Leather Shoes 372,6,48,Nike,piece,5826.66,7899.26,True
+373,Adidas Sports Shoes 870,6,47,Adidas,box,2696.37,3961.06,True
+374,Woodland Casual Sneakers 325,6,17,Woodland,set,20556.13,31218.52,True
+375,Nike Sports Shoes 602,6,56,Nike,pack,24422.25,30117.91,True
+376,Liberty Running Shoes 254,6,92,Liberty,pack,24696.42,34584.88,True
+377,Urban Ladder Bookshelf 465,7,57,Urban Ladder,set,30500.74,42781.02,True
+378,Godrej Interio Wardrobe 483,7,77,Godrej Interio,kg,19899.23,32720.06,True
+379,Durian Bed Frame Queen Size 260,7,95,Durian,kg,13908.19,18562.65,True
+380,Durian Bed Frame Queen Size 383,7,59,Durian,pack,19688.24,30463.59,False
+381,Godrej Interio Bookshelf 876,7,71,Godrej Interio,box,495.19,589.88,True
+382,Pepperfry Wooden Study Table 659,7,41,Pepperfry,kg,1675.17,2352.93,True
+383,Nilkamal Bed Frame Queen Size 868,7,70,Nilkamal,piece,976.6,1296.44,True
+384,Nilkamal Wooden Study Table 642,7,83,Nilkamal,set,342.71,622.6,True
+385,Durian TV Unit 708,7,33,Durian,kg,18651.81,22208.24,True
+386,Godrej Interio TV Unit 702,7,99,Godrej Interio,set,6856.32,9664.72,True
+387,Durian TV Unit 298,7,38,Durian,kg,29370.17,37378.91,True
+388,Urban Ladder Dining Table Set 324,7,57,Urban Ladder,box,8463.46,10643.57,False
+389,Urban Ladder TV Unit 303,7,19,Urban Ladder,pack,31006.65,42877.38,True
+390,Urban Ladder TV Unit 614,7,45,Urban Ladder,piece,4371.29,5282.78,True
+391,Urban Ladder 3-Seater Sofa 596,7,82,Urban Ladder,kg,9410.04,13164.12,True
+392,Nilkamal Bookshelf 420,7,15,Nilkamal,set,2018.01,2405.0,True
+393,Godrej Interio Bed Frame Queen Size 427,7,61,Godrej Interio,pack,22535.49,40886.53,True
+394,Godrej Interio TV Unit 739,7,73,Godrej Interio,kg,17769.02,21597.31,True
+395,Pepperfry 3-Seater Sofa 177,7,63,Pepperfry,kg,10222.81,12245.2,False
+396,Durian Bookshelf 486,7,95,Durian,box,618.19,870.95,True
+397,Pepperfry Office Chair 670,7,63,Pepperfry,pack,3355.25,4327.05,True
+398,Durian TV Unit 473,7,68,Durian,set,6375.76,9343.61,True
+399,Pepperfry Dining Table Set 561,7,77,Pepperfry,box,25481.85,36309.81,True
+400,Durian Dining Table Set 219,7,79,Durian,set,8789.31,11126.6,True
+401,Nilkamal Bed Frame Queen Size 370,7,50,Nilkamal,piece,33066.25,43120.6,True
+402,Urban Ladder TV Unit 964,7,62,Urban Ladder,box,15390.54,25467.24,True
+403,Durian Wardrobe 594,7,21,Durian,piece,8590.19,12603.41,True
+404,Urban Ladder 3-Seater Sofa 619,7,48,Urban Ladder,kg,8544.77,12446.3,True
+405,Pepperfry Office Chair 183,7,67,Pepperfry,kg,32439.07,41760.62,True
+406,Nilkamal Dining Table Set 604,7,29,Nilkamal,pack,20064.22,26729.34,True
+407,Pepperfry 3-Seater Sofa 141,7,8,Pepperfry,box,16097.35,28820.38,True
+408,Nilkamal Wooden Study Table 393,7,30,Nilkamal,kg,9272.64,15878.0,True
+409,Pepperfry Dining Table Set 473,7,73,Pepperfry,piece,8346.09,12904.55,True
+410,Nilkamal Bookshelf 410,7,17,Nilkamal,kg,26543.86,41661.29,True
+411,Urban Ladder Office Chair 292,7,8,Urban Ladder,kg,17169.65,27511.54,True
+412,Urban Ladder Dining Table Set 307,7,92,Urban Ladder,box,13250.79,16827.89,True
+413,Nilkamal Wardrobe 940,7,74,Nilkamal,kg,18811.38,26401.54,True
+414,Pepperfry 3-Seater Sofa 290,7,52,Pepperfry,piece,19280.42,32901.09,True
+415,Pepperfry Wardrobe 600,7,61,Pepperfry,set,22283.51,34411.23,True
+416,Durian 3-Seater Sofa 294,7,32,Durian,piece,17475.49,21008.37,True
+417,Durian Wardrobe 324,7,93,Durian,pack,20807.64,26209.84,True
+418,Durian TV Unit 521,7,73,Durian,kg,959.54,1371.05,True
+419,Nilkamal Dining Table Set 111,7,88,Nilkamal,box,27652.75,35624.7,True
+420,Nilkamal Bed Frame Queen Size 777,7,77,Nilkamal,kg,1697.39,2229.66,True
+421,Pepperfry 3-Seater Sofa 846,7,4,Pepperfry,piece,34825.6,44533.02,True
+422,Durian Wooden Study Table 726,7,19,Durian,kg,6363.21,10524.83,True
+423,Urban Ladder Dining Table Set 559,7,50,Urban Ladder,pack,15249.4,23328.2,True
+424,Nilkamal Wooden Study Table 736,7,45,Nilkamal,kg,7913.11,13797.38,True
+425,Godrej Interio Wardrobe 169,7,75,Godrej Interio,set,13386.94,20727.75,True
+426,Urban Ladder Wardrobe 384,7,12,Urban Ladder,set,23273.97,36099.37,True
+427,Godrej Interio Wardrobe 618,7,64,Godrej Interio,box,19401.49,30255.85,True
+428,Urban Ladder Dining Table Set 807,7,26,Urban Ladder,kg,13681.47,24845.32,True
+429,Pepperfry Dining Table Set 741,7,28,Pepperfry,set,14682.37,21553.26,False
+430,Godrej Interio Dining Table Set 887,7,4,Godrej Interio,box,15558.94,20486.73,True
+431,Urban Ladder Office Chair 972,7,58,Urban Ladder,pack,1601.24,2188.07,True
+432,Urban Ladder Office Chair 647,7,32,Urban Ladder,set,3290.91,4938.06,True
+433,Godrej Interio Wardrobe 947,7,67,Godrej Interio,box,29133.68,41915.85,True
+434,Durian Bookshelf 682,7,20,Durian,piece,28324.1,39502.32,True
+435,Pepperfry Bed Frame Queen Size 274,7,14,Pepperfry,kg,8673.3,14061.57,True
+436,Godrej Interio Bookshelf 991,7,73,Godrej Interio,piece,30188.85,39903.47,True
+437,Pepperfry Dining Table Set 320,7,88,Pepperfry,set,1180.94,1645.26,True
+438,Durian Bookshelf 897,7,16,Durian,kg,29609.64,42013.37,True
+439,Cosco Gym Gloves 303,8,86,Cosco,kg,16384.37,24177.5,True
+440,Yonex Yoga Mat 586,8,45,Yonex,set,18426.72,21711.58,True
+441,Yonex Badminton Racket 903,8,42,Yonex,box,9125.25,11071.59,True
+442,Nivia Cricket Bat 426,8,86,Nivia,kg,33001.02,42463.37,True
+443,Boldfit Gym Gloves 233,8,6,Boldfit,pack,8867.02,16017.55,True
+444,Boldfit Badminton Racket 944,8,79,Boldfit,set,25677.56,36167.71,True
+445,Nivia Cricket Bat 743,8,42,Nivia,set,15760.31,24394.99,True
+446,Cosco Gym Gloves 316,8,97,Cosco,box,10879.24,15516.16,True
+447,Boldfit Gym Gloves 252,8,37,Boldfit,piece,1242.94,2233.96,True
+448,SG Yoga Mat 187,8,95,SG,box,13168.61,16737.71,True
+449,Nivia Dumbbell Set 515,8,16,Nivia,kg,12121.22,17147.03,True
+450,Nivia Cricket Bat 451,8,56,Nivia,piece,21161.72,28639.26,True
+451,Boldfit Dumbbell Set 391,8,85,Boldfit,box,567.21,896.57,True
+452,Nivia Yoga Mat 142,8,71,Nivia,box,25256.71,39244.9,True
+453,Boldfit Yoga Mat 667,8,62,Boldfit,piece,15600.15,26484.17,True
+454,Decathlon Skipping Rope 737,8,50,Decathlon,box,25444.03,30727.43,True
+455,Decathlon Cycling Helmet 347,8,95,Decathlon,set,11202.12,15041.7,True
+456,Boldfit Yoga Mat 330,8,72,Boldfit,pack,23728.17,35514.7,True
+457,SG Skipping Rope 598,8,47,SG,box,3856.5,6433.69,True
+458,Yonex Cricket Bat 139,8,45,Yonex,piece,14575.25,23650.4,True
+459,Boldfit Cycling Helmet 783,8,82,Boldfit,set,5306.69,8401.4,True
+460,Yonex Skipping Rope 819,8,99,Yonex,piece,8247.33,11263.14,True
+461,SG Yoga Mat 465,8,91,SG,set,7930.17,9645.59,True
+462,SG Yoga Mat 818,8,71,SG,set,35932.03,43784.33,True
+463,Yonex Skipping Rope 747,8,39,Yonex,piece,4889.54,7582.4,True
+464,Nivia Skipping Rope 856,8,65,Nivia,kg,14224.64,19773.23,True
+465,Nivia Dumbbell Set 609,8,65,Nivia,piece,31034.45,37134.87,True
+466,Yonex Skipping Rope 646,8,3,Yonex,pack,23818.21,41009.72,True
+467,Yonex Cycling Helmet 717,8,13,Yonex,box,3032.97,5019.9,True
+468,Nivia Yoga Mat 490,8,53,Nivia,kg,7206.57,11469.35,True
+469,SG Football 549,8,45,SG,pack,6285.72,10538.79,True
+470,Nivia Skipping Rope 230,8,58,Nivia,kg,14521.47,19945.67,True
+471,Cosco Football 905,8,46,Cosco,kg,27784.17,34052.83,True
+472,Yonex Cycling Helmet 386,8,81,Yonex,set,11801.97,16469.12,True
+473,Nivia Gym Gloves 577,8,12,Nivia,box,30333.51,40682.88,True
+474,Nivia Gym Gloves 534,8,49,Nivia,piece,1140.94,1801.51,True
+475,SG Cycling Helmet 558,8,5,SG,box,2753.01,4077.22,True
+476,Nivia Cycling Helmet 478,8,45,Nivia,set,5318.01,8463.18,True
+477,Decathlon Football 910,8,94,Decathlon,box,13644.85,18721.82,True
+478,Nivia Cycling Helmet 775,8,15,Nivia,pack,21906.81,30341.55,True
+479,Decathlon Gym Gloves 145,8,55,Decathlon,pack,8109.19,11554.93,True
+480,Decathlon Yoga Mat 293,8,57,Decathlon,pack,28926.06,36504.72,True
+481,SG Skipping Rope 853,8,61,SG,kg,6180.79,7540.43,True
+482,Boldfit Yoga Mat 920,8,16,Boldfit,box,16410.46,21940.04,True
+483,SG Skipping Rope 965,8,22,SG,kg,21687.66,34366.04,True
+484,Cosco Cricket Bat 460,8,46,Cosco,box,5206.64,8728.99,True
+485,Nivia Skipping Rope 670,8,56,Nivia,pack,7161.32,9005.95,True
+486,Cosco Cricket Bat 646,8,89,Cosco,box,6821.73,11624.03,True
+487,Nivia Badminton Racket 962,8,35,Nivia,pack,411.72,548.89,True
+488,Cosco Badminton Racket 987,8,52,Cosco,set,11996.77,21733.74,True
+489,Decathlon Yoga Mat 380,8,23,Decathlon,piece,20648.83,29178.31,True
+490,Cosco Gym Gloves 582,8,27,Cosco,box,2249.88,3371.17,True
+491,Boldfit Yoga Mat 779,8,63,Boldfit,set,6190.8,8417.24,True
+492,Boldfit Cricket Bat 901,8,21,Boldfit,kg,7582.42,11283.15,True
+493,Cosco Dumbbell Set 258,8,58,Cosco,kg,23237.91,39546.33,True
+494,SG Gym Gloves 544,8,65,SG,set,25841.29,39711.66,True
+495,Decathlon Cricket Bat 749,8,69,Decathlon,kg,29611.34,38026.89,True
+496,SG Gym Gloves 697,8,38,SG,box,26053.34,30916.9,True
+497,Nivia Dumbbell Set 306,8,64,Nivia,pack,12331.39,18856.11,True
+498,Yonex Skipping Rope 616,8,1,Yonex,box,9406.38,11839.45,True
+499,Yonex Dumbbell Set 764,8,65,Yonex,pack,13026.55,19107.74,True
+500,Nivia Football 295,8,92,Nivia,pack,2079.6,3542.56,True
